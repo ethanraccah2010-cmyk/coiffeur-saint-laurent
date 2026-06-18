@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO (unique à cette page) ============ -->
+  <title>Prestations &amp; tarifs — Coiffure Saint Laurent, Paris 10ᵉ</title>
+  <meta name="description" content="La carte de Coiffure Saint Laurent : coupe homme/femme/enfant, coupe à sec & au rasoir, couleurs bio, soin & rituels (massage cuir chevelu), manucure, vernis, épilation sourcils. Tarifs indicatifs « dès … »." />
+  <meta name="theme-color" content="#16130F" />
+  <link rel="canonical" href="https://coiffuresaintlaurent.fr/prestations" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Prestations & tarifs — Coiffure Saint Laurent" />
+  <meta property="og:description" content="Coupe, couleur bio, soin & rituels, beauté. La carte complète du salon visagiste de Paris 10ᵉ." />
+  <meta property="og:url" content="https://coiffuresaintlaurent.fr/prestations" />
+  <meta property="og:image" content="https://coiffuresaintlaurent.fr/images/og.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ====================== NAVIGATION ====================== -->
+  <header class="nav is-scrolled" data-nav>
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+        <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+        <span class="brand__text">
+          <strong>Coiffure Saint Laurent</strong>
+          <span>Paris 10ᵉ · Visagiste</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="prestations.html" aria-current="page">Prestations</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--outline nav__cta" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+      <button class="nav__toggle" data-nav-toggle aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu">
+      <a href="index.html">Accueil</a>
+      <a href="prestations.html">Prestations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--outline-light" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================== EN-TÊTE DE PAGE ====================== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="label">La carte</span>
+        <h1>Prestations &amp; <span class="serif-accent">tarifs</span></h1>
+        <p>Des tarifs indicatifs « dès… » qui varient selon la longueur, la
+          matière et le temps passé. Toutes nos colorations sont bio. Un doute&nbsp;?
+          On vous conseille avec plaisir, avec ou sans rendez-vous.</p>
+        <nav class="breadcrumb" aria-label="Fil d'ariane">
+          <a href="index.html">Accueil</a> · Prestations
+        </nav>
+      </div>
+    </section>
+
+    <!-- Liens d'ancrage rapides -->
+    <section class="section" style="padding-bottom:0;">
+      <div class="container">
+        <div class="lieu__tags" style="margin:0 0 8px;">
+          <span><a href="#coupe">Coupe &amp; coiffage</a></span>
+          <span><a href="#couleur">Couleur bio</a></span>
+          <span><a href="#soin">Soin &amp; rituels</a></span>
+          <span><a href="#beaute">Beauté</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      ★★★ COMMENT MODIFIER LA CARTE ★★★
+      Chaque prestation est un <li> : le nom dans .name (avec un <small> facultatif
+      pour la précision), un .dots pour le filet pointillé, puis le prix dans .price.
+      Dupliquez un <li> pour ajouter une ligne ; changez le nombre dans .price.
+      Les tarifs sont INDICATIFS — adaptez-les avec le salon.
+    -->
+    <section class="section">
+      <div class="container">
+        <div class="menu__families">
+
+          <!-- ===== COUPE & COIFFAGE ===== -->
+          <div class="menu-family" id="coupe">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+              <h3>Coupe &amp; coiffage</h3>
+            </div>
+            <p class="menu-family__note">Homme · Femme · Enfant — toutes textures</p>
+            <ul class="menu-list">
+              <li><span class="name">Coupe homme<small>shampoing, coupe, coiffage</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>22&nbsp;€</span></li>
+              <li><span class="name">Coupe enfant<small>jusqu'à 10 ans</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>18&nbsp;€</span></li>
+              <li><span class="name">Coupe femme + brushing<small>diagnostic visagiste inclus</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>45&nbsp;€</span></li>
+              <li><span class="name">Coupe sur cheveux secs<small>lecture de la vraie matière</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>40&nbsp;€</span></li>
+              <li><span class="name">Coupe au rasoir<small>effilage, flou, légèreté</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>30&nbsp;€</span></li>
+              <li><span class="name">Brushing seul</span><span class="dots"></span><span class="price"><span class="from">dès</span>28&nbsp;€</span></li>
+              <li><span class="name">Taille &amp; entretien de barbe</span><span class="dots"></span><span class="price"><span class="from">dès</span>15&nbsp;€</span></li>
+              <li><span class="name">Coiffure mariage / événementiel<small>essai possible · sur devis</small></span><span class="dots"></span><span class="price">sur devis</span></li>
+            </ul>
+          </div>
+
+          <!-- ===== COULEUR BIO ===== -->
+          <div class="menu-family" id="couleur">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+              <h3>Couleur bio</h3>
+            </div>
+            <p class="menu-family__note">Colorations végétales &amp; respectueuses du cheveu</p>
+            <ul class="menu-list">
+              <li><span class="name">Couleur bio racines</span><span class="dots"></span><span class="price"><span class="from">dès</span>45&nbsp;€</span></li>
+              <li><span class="name">Couleur bio complète</span><span class="dots"></span><span class="price"><span class="from">dès</span>60&nbsp;€</span></li>
+              <li><span class="name">Balayage / mèches</span><span class="dots"></span><span class="price"><span class="from">dès</span>75&nbsp;€</span></li>
+              <li><span class="name">Patine / gloss<small>raviver les reflets</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>30&nbsp;€</span></li>
+              <li><span class="name">Décoloration / blond platine<small>diagnostic préalable</small></span><span class="dots"></span><span class="price">sur devis</span></li>
+            </ul>
+            <span class="menu-bio"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Toutes nos couleurs sont bio</span>
+          </div>
+
+          <!-- ===== SOIN & RITUELS ===== -->
+          <div class="menu-family" id="soin">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i>
+              <h3>Soin &amp; rituels</h3>
+            </div>
+            <p class="menu-family__note">Prendre soin, prendre le temps</p>
+            <ul class="menu-list">
+              <li><span class="name">Massage du cuir chevelu<small>rituel relaxant</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>20&nbsp;€</span></li>
+              <li><span class="name">Soin profond hydratation</span><span class="dots"></span><span class="price"><span class="from">dès</span>18&nbsp;€</span></li>
+              <li><span class="name">Soin réparateur / fibre</span><span class="dots"></span><span class="price"><span class="from">dès</span>25&nbsp;€</span></li>
+              <li><span class="name">Rituel complet<small>massage + soin + brushing</small></span><span class="dots"></span><span class="price"><span class="from">dès</span>55&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <!-- ===== BEAUTÉ ===== -->
+          <div class="menu-family" id="beaute">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-spa" aria-hidden="true"></i>
+              <h3>Beauté</h3>
+            </div>
+            <p class="menu-family__note">Mains &amp; regard</p>
+            <ul class="menu-list">
+              <li><span class="name">Manucure</span><span class="dots"></span><span class="price"><span class="from">dès</span>20&nbsp;€</span></li>
+              <li><span class="name">Pose de vernis</span><span class="dots"></span><span class="price"><span class="from">dès</span>12&nbsp;€</span></li>
+              <li><span class="name">Vernis semi-permanent</span><span class="dots"></span><span class="price"><span class="from">dès</span>25&nbsp;€</span></li>
+              <li><span class="name">Épilation des sourcils</span><span class="dots"></span><span class="price"><span class="from">dès</span>10&nbsp;€</span></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Encart à domicile rappelé en bas de carte -->
+        <div class="domicile reveal" style="margin-top:64px;">
+          <div>
+            <span class="domicile__zone"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Paris &amp; Île-de-France</span>
+            <h2>Toutes ces prestations… chez vous</h2>
+            <p>Mariage, événement ou confort du domicile : la plupart de nos
+              prestations sont réalisables à domicile. Demandez un devis.</p>
+            <a class="btn btn--solid" href="contact.html#rdv">
+              <i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Demander un déplacement
+            </a>
+          </div>
+          <div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+            <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+            <span class="brand__text">
+              <strong>Coiffure Saint Laurent</strong>
+              <span>Paris 10ᵉ · Visagiste</span>
+            </span>
+          </a>
+          <p>Salon visagiste mixte &amp; cabinet de curiosités au cœur du 10ᵉ.
+            Coupe, couleurs bio, soin et beauté — avec ou sans rendez-vous, et
+            à domicile dans toute l'Île-de-France.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/coiffure_saint_laurent/" target="_blank" rel="noopener" aria-label="Instagram Coiffure Saint Laurent">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/coiffuresaintlaurent" target="_blank" rel="noopener" aria-label="Facebook Coiffure Saint Laurent">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="tel:+33659065587" aria-label="Appeler le salon">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="prestations.html">Prestations</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Horaires</h4>
+          <ul class="footer__hours">
+            <li><span>Lundi</span><span class="rdv">Sur RDV</span></li>
+            <li><span>Mar–Sam</span><span>10h–19h30</span></li>
+            <li><span>Dimanche</span><span class="rdv">Sur RDV</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>20 rue Saint-Laurent<br />75010 Paris</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+33659065587">06 59 06 55 87</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Coiffure Saint Laurent · Tous droits réservés</span>
+        <span>20 rue Saint-Laurent, 75010 Paris</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

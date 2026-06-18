@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO (unique à cette page) ============ -->
+  <title>Galerie — réalisations de Coiffure Saint Laurent, Paris 10ᵉ</title>
+  <meta name="description" content="Les réalisations de Coiffure Saint Laurent : coupes homme, femme et enfant, cheveux courts, bouclés, longs, blond platine et couleurs bio — et l'ambiance brocante du salon parisien." />
+  <meta name="theme-color" content="#16130F" />
+  <link rel="canonical" href="https://coiffuresaintlaurent.fr/galerie" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Galerie des réalisations — Coiffure Saint Laurent" />
+  <meta property="og:description" content="Coupes mixtes, couleurs bio et ambiance cabinet de curiosités au salon Coiffure Saint Laurent (Paris 10ᵉ)." />
+  <meta property="og:url" content="https://coiffuresaintlaurent.fr/galerie" />
+  <meta property="og:image" content="https://coiffuresaintlaurent.fr/images/og.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ====================== NAVIGATION ====================== -->
+  <header class="nav is-scrolled" data-nav>
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+        <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+        <span class="brand__text">
+          <strong>Coiffure Saint Laurent</strong>
+          <span>Paris 10ᵉ · Visagiste</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="prestations.html">Prestations</a>
+        <a href="galerie.html" aria-current="page">Galerie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--outline nav__cta" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+      <button class="nav__toggle" data-nav-toggle aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu">
+      <a href="index.html">Accueil</a>
+      <a href="prestations.html">Prestations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--outline-light" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================== EN-TÊTE DE PAGE ====================== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="label">Réalisations</span>
+        <h1>La <span class="serif-accent">galerie</span></h1>
+        <p>Toutes les têtes y passent : hommes, femmes, enfants · cheveux courts,
+          bouclés, longs, blond platine, couleurs bio… et quelques coins du salon.
+          Cliquez sur une photo pour l'agrandir.</p>
+        <nav class="breadcrumb" aria-label="Fil d'ariane">
+          <a href="index.html">Accueil</a> · Galerie
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!--
+          ★★★ AJOUTER / CHANGER LES PHOTOS ★★★
+          - Déposez vos images dans /images.
+          - Chaque vignette est un <div class="g-cell" data-lb-item> contenant une <img>.
+          - data-fallback affiche un placeholder élégant si l'image manque.
+          - Dupliquez un bloc .g-cell pour ajouter une photo ; modifiez src et alt.
+          - La mosaïque est en colonnes (hauteurs variables, façon « masonry »).
+        -->
+        <div class="gallery reveal" data-gallery>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-1.jpg" data-fallback alt="Coupe homme dégradée au rasoir — Coiffure Saint Laurent" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-2.jpg" data-fallback alt="Coupe femme carré et brushing soigné" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-3.jpg" data-fallback alt="Blond platine réalisé en couleur bio" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-4.jpg" data-fallback alt="Coupe enfant au salon parisien" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-5.jpg" data-fallback alt="Cheveux longs bouclés et définis" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-6.jpg" data-fallback alt="Couleur bio cuivrée et coiffage naturel" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-7.jpg" data-fallback alt="Coupe courte texturée pour femme" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/real-8.jpg" data-fallback alt="Chignon de mariage réalisé à domicile" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/lieu-1.jpg" data-fallback alt="Mobilier ancien et lampes du salon-brocante" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/lieu-2.jpg" data-fallback alt="Violoncelle et vinyles dans le décor du salon" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/lieu-3.jpg" data-fallback alt="Un chat du salon installé sur un fauteuil ancien" />
+          </div>
+          <div class="g-cell" data-lb-item tabindex="0" role="button" aria-label="Agrandir la photo">
+            <img src="images/lieu-4.jpg" data-fallback alt="Lumière tungstène dorée et bibelots de brocante" />
+          </div>
+        </div>
+
+        <!-- CTA bas de galerie -->
+        <div class="sec-head reveal" style="margin-top:56px;max-width:none;margin-bottom:0;">
+          <h2>Envie de changer de tête&nbsp;?</h2>
+          <p style="margin-bottom:24px;">Avec ou sans rendez-vous, au salon ou chez vous.</p>
+          <a class="btn btn--outline" href="contact.html#rdv">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i> Demander un rendez-vous
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== LIGHTBOX ====================== -->
+  <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+    <button class="lightbox__btn lightbox__close" aria-label="Fermer">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Photo précédente">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <div class="lightbox__img-wrap"></div>
+    <button class="lightbox__btn lightbox__next" aria-label="Photo suivante">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+            <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+            <span class="brand__text">
+              <strong>Coiffure Saint Laurent</strong>
+              <span>Paris 10ᵉ · Visagiste</span>
+            </span>
+          </a>
+          <p>Salon visagiste mixte &amp; cabinet de curiosités au cœur du 10ᵉ.
+            Coupe, couleurs bio, soin et beauté — avec ou sans rendez-vous, et
+            à domicile dans toute l'Île-de-France.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/coiffure_saint_laurent/" target="_blank" rel="noopener" aria-label="Instagram Coiffure Saint Laurent">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/coiffuresaintlaurent" target="_blank" rel="noopener" aria-label="Facebook Coiffure Saint Laurent">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="tel:+33659065587" aria-label="Appeler le salon">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="prestations.html">Prestations</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Horaires</h4>
+          <ul class="footer__hours">
+            <li><span>Lundi</span><span class="rdv">Sur RDV</span></li>
+            <li><span>Mar–Sam</span><span>10h–19h30</span></li>
+            <li><span>Dimanche</span><span class="rdv">Sur RDV</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>20 rue Saint-Laurent<br />75010 Paris</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+33659065587">06 59 06 55 87</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Coiffure Saint Laurent · Tous droits réservés</span>
+        <span>20 rue Saint-Laurent, 75010 Paris</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

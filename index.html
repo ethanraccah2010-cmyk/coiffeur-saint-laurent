@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO (unique à cette page) ============ -->
+  <title>Coiffure Saint Laurent — Salon visagiste & cabinet de curiosités, Paris 10ᵉ</title>
+  <meta name="description" content="Coiffure Saint Laurent, salon visagiste mixte au cœur du Paris 10ᵉ (Porte Saint-Denis). Coupe à sec, rasoir, couleurs bio, mariage. Avec & sans rendez-vous, déplacement à domicile à Paris & en Île-de-France. ☎ 06 59 06 55 87." />
+  <meta name="theme-color" content="#16130F" />
+  <link rel="canonical" href="https://coiffuresaintlaurent.fr/" />
+
+  <!-- ============ Open Graph / réseaux ============ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Coiffure Saint Laurent — Le salon-brocante visagiste de Paris 10ᵉ" />
+  <meta property="og:description" content="Coupe sur cheveux secs, rasoir, couleurs bio, mariage. Un salon cabinet de curiosités — antiquités, instruments, lumière dorée… et nos chats. Avec & sans RDV + à domicile." />
+  <meta property="og:url" content="https://coiffuresaintlaurent.fr/" />
+  <meta property="og:image" content="https://coiffuresaintlaurent.fr/images/og.jpg" />
+
+  <!-- ============ Favicon (emoji ciseaux, aucun fichier requis) ============ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+
+  <!-- ============ Google Fonts : Fraunces (titres) + Inter (corps) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ============ Font Awesome 6 (CDN) ============ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ============ JSON-LD — HairSalon (données structurées) ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Coiffure Saint Laurent",
+    "image": "https://coiffuresaintlaurent.fr/images/og.jpg",
+    "url": "https://coiffuresaintlaurent.fr/",
+    "telephone": "+33659065587",
+    "priceRange": "€€",
+    "description": "Salon visagiste mixte à Paris 10ᵉ (Porte Saint-Denis / Gare de l'Est) : coupe sur cheveux secs, coupe au rasoir, massage du cuir chevelu, couleurs bio, brushing et coiffure de mariage. Avec & sans rendez-vous, et déplacement à domicile à Paris et en Île-de-France.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "20 rue Saint-Laurent",
+      "addressLocality": "Paris",
+      "postalCode": "75010",
+      "addressCountry": "FR"
+    },
+    "areaServed": "Paris et Île-de-France",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:30" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/coiffure_saint_laurent/",
+      "https://www.facebook.com/coiffuresaintlaurent"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ====================== NAVIGATION ====================== -->
+  <!-- Transparente sur le hero, devient sombre/opaque au scroll (voir script.js + .is-scrolled) -->
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <!-- Wordmark à gauche : logo cursif PNG transparent. Si le fichier manque,
+           le logo se masque et le wordmark texte (serif) prend le relais. -->
+      <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+        <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+        <span class="brand__text">
+          <strong>Coiffure Saint Laurent</strong>
+          <span>Paris 10ᵉ · Visagiste</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="prestations.html">Prestations</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--outline nav__cta" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+
+      <button class="nav__toggle" data-nav-toggle aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="nav__mobile" id="mobile-menu">
+      <a href="index.html">Accueil</a>
+      <a href="prestations.html">Prestations</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--outline-light" href="contact.html#rdv">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================== HERO SOMBRE PLEIN-CADRE ====================== -->
+    <section class="hero">
+      <!-- ★ PHOTO : devanture noire du salon. Remplacez images/devanture.jpg ★ -->
+      <div class="hero__bg">
+        <img src="images/devanture.jpg" data-fallback alt="Devanture noire du salon Coiffure Saint Laurent, rue Saint-Laurent à Paris 10ᵉ" />
+      </div>
+
+      <div class="container hero__inner">
+        <span class="hero__note reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <strong>« On vient pour la coupe, on revient pour l'âme du lieu »</strong>
+          <small>— avis Google</small>
+        </span>
+
+        <!-- Wordmark cursif (logo). Se masque proprement si le PNG manque. -->
+        <img class="hero__wordmark reveal" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+
+        <h1 class="reveal" data-delay="1">
+          Le salon-brocante<br /><span class="serif-accent">visagiste</span> de Paris&nbsp;10ᵉ
+        </h1>
+        <p class="hero__sub reveal" data-delay="1">
+          Un cabinet de curiosités où l'on coiffe : mobilier ancien, violoncelles,
+          vieux livres, lumière tungstène dorée — et nos chats. Coupe sur-mesure
+          pour homme, femme et enfant, toutes textures.
+        </p>
+
+        <div class="hero__cta reveal" data-delay="2">
+          <a class="btn btn--outline-light" href="contact.html#rdv">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i> Réserver une visite
+          </a>
+          <a class="btn btn--outline-light" href="tel:+33659065587">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i> 06&nbsp;59&nbsp;06&nbsp;55&nbsp;87
+          </a>
+        </div>
+      </div>
+
+      <span class="hero__scroll" aria-hidden="true">
+        Découvrir
+        <i class="fa-solid fa-chevron-down"></i>
+      </span>
+    </section>
+
+    <!-- ====================== BANDEAU RÉASSURANCE ====================== -->
+    <section class="reassure">
+      <div class="container">
+        <div class="reassure__row">
+          <div class="reassure__item">
+            <i class="fa-solid fa-user-pen" aria-hidden="true"></i>
+            <span><strong>Visagiste</strong><small>coupe pensée pour vous</small></span>
+          </div>
+          <div class="reassure__item">
+            <i class="fa-solid fa-people-roof" aria-hidden="true"></i>
+            <span><strong>Homme · Femme · Enfant</strong><small>toutes textures</small></span>
+          </div>
+          <div class="reassure__item">
+            <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+            <span><strong>Couleurs bio</strong><small>respect du cheveu</small></span>
+          </div>
+          <div class="reassure__item">
+            <i class="fa-solid fa-door-open" aria-hidden="true"></i>
+            <span><strong>Avec &amp; sans RDV</strong><small>on s'adapte à vous</small></span>
+          </div>
+          <div class="reassure__item">
+            <i class="fa-solid fa-house-chimney" aria-hidden="true"></i>
+            <span><strong>À domicile</strong><small>Paris &amp; Île-de-France</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 01 — LE LIEU (collage brocante) ====================== -->
+    <section class="section lieu">
+      <div class="container">
+        <div class="lieu__grid">
+          <div class="lieu__text reveal">
+            <span class="sec-index"><span class="num">01</span> Le lieu</span>
+            <h2>Un cabinet de curiosités<br />où l'on coiffe</h2>
+            <p class="lead">
+              Poussez la porte noire : mobilier ancien en bois, violoncelles posés
+              contre le mur, piles de vieux livres, vinyles, abat-jours et carrelage
+              d'époque. Une lumière tungstène dorée qui réchauffe tout.
+            </p>
+            <p>
+              Ici, on prend le temps. On discute, on écoute un disque, on croise
+              l'un des chats du salon qui s'installe sur un fauteuil. L'ambiance est
+              cool, familiale, chaleureuse — on vient autant pour l'atmosphère que
+              pour la coupe.
+            </p>
+            <div class="lieu__tags">
+              <span>Antiquités</span>
+              <span>Violoncelles &amp; vinyles</span>
+              <span>Lumière dorée</span>
+              <span>Nos chats</span>
+              <span>Carrelage ancien</span>
+            </div>
+          </div>
+
+          <!-- Collage : tirages « scotchés » légèrement inclinés -->
+          <div class="collage reveal" data-delay="1">
+            <figure class="polaroid">
+              <img src="images/lieu-1.jpg" data-fallback alt="Mobilier ancien en bois et lampes à abat-jour du salon" />
+              <figcaption>le coin lecture</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img src="images/lieu-2.jpg" data-fallback alt="Un violoncelle posé contre le mur du salon" />
+              <figcaption>la musique</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img src="images/lieu-3.jpg" data-fallback alt="Un chat installé sur un fauteuil ancien du salon" />
+              <figcaption>le patron des lieux</figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img src="images/lieu-4.jpg" data-fallback alt="Lumière tungstène dorée et bibelots de brocante" />
+              <figcaption>la lumière</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 02 — SAVOIR-FAIRE ====================== -->
+    <section class="section section--creme2">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-index"><span class="num">02</span> Savoir-faire</span>
+          <h2>Une approche visagiste, pour tous</h2>
+          <p>La coupe part de vous : votre visage, votre matière, votre allure.
+            Homme, femme, enfant — toutes textures.</p>
+        </div>
+
+        <div class="savoir__grid reveal">
+          <div class="savoir__item">
+            <div class="savoir__num">i.</div>
+            <i class="fa-solid fa-user-pen" aria-hidden="true"></i>
+            <h3>Coupe visagiste</h3>
+            <p>Une coupe dessinée selon votre visage et votre style, pensée pour
+              bien tomber au quotidien.</p>
+          </div>
+          <div class="savoir__item">
+            <div class="savoir__num">ii.</div>
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+            <h3>Coupe à sec</h3>
+            <p>On coupe sur cheveux secs pour lire la vraie matière et respecter
+              le mouvement naturel.</p>
+          </div>
+          <div class="savoir__item">
+            <div class="savoir__num">iii.</div>
+            <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+            <h3>Coupe au rasoir</h3>
+            <p>Un travail au rasoir pour des effilages doux, du flou et de la
+              légèreté sur la longueur.</p>
+          </div>
+          <div class="savoir__item">
+            <div class="savoir__num">iv.</div>
+            <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i>
+            <h3>Massage du cuir chevelu</h3>
+            <p>Un rituel relaxant qui stimule le cuir chevelu — un vrai moment
+              de détente avant la coupe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 03 — APERÇU PRESTATIONS ====================== -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-index"><span class="num">03</span> La carte</span>
+          <h2>Coiffure, couleur bio, soin &amp; beauté</h2>
+          <p>Quelques repères. La carte complète, par familles et avec les tarifs
+            indicatifs, est sur la page Prestations.</p>
+        </div>
+
+        <div class="menu__families reveal">
+          <div class="menu-family">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+              <h3>Coupe &amp; coiffage</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span class="name">Coupe homme</span><span class="dots"></span><span class="price"><span class="from">dès</span>22&nbsp;€</span></li>
+              <li><span class="name">Coupe femme + brushing</span><span class="dots"></span><span class="price"><span class="from">dès</span>45&nbsp;€</span></li>
+              <li><span class="name">Coupe au rasoir</span><span class="dots"></span><span class="price"><span class="from">dès</span>30&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <div class="menu-family">
+            <div class="menu-family__head">
+              <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+              <h3>Couleur bio</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span class="name">Couleur bio racines</span><span class="dots"></span><span class="price"><span class="from">dès</span>45&nbsp;€</span></li>
+              <li><span class="name">Balayage / mèches</span><span class="dots"></span><span class="price"><span class="from">dès</span>75&nbsp;€</span></li>
+              <li><span class="name">Patine / gloss</span><span class="dots"></span><span class="price"><span class="from">dès</span>30&nbsp;€</span></li>
+            </ul>
+            <span class="menu-bio"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Colorations bio &amp; respectueuses</span>
+          </div>
+        </div>
+
+        <div style="margin-top:40px;">
+          <a class="link-arrow reveal" href="prestations.html">
+            Voir toute la carte <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 04 — APERÇU GALERIE ====================== -->
+    <section class="section section--creme2">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-index"><span class="num">04</span> Réalisations</span>
+          <h2>Toutes les têtes, tous les styles</h2>
+          <p>Hommes, femmes, enfants · cheveux courts, bouclés, longs, blond
+            platine… La mixité, c'est la maison.</p>
+        </div>
+
+        <div class="gallery-preview reveal">
+          <div class="g-item"><img src="images/real-1.jpg" data-fallback alt="Coupe homme dégradée réalisée au salon" /></div>
+          <div class="g-item"><img src="images/real-2.jpg" data-fallback alt="Coupe femme carré et brushing" /></div>
+          <div class="g-item"><img src="images/real-3.jpg" data-fallback alt="Blond platine réalisé en couleur bio" /></div>
+          <div class="g-item"><img src="images/real-4.jpg" data-fallback alt="Coupe enfant au salon Coiffure Saint Laurent" /></div>
+        </div>
+
+        <div style="margin-top:36px;">
+          <a class="link-arrow reveal" href="galerie.html">
+            Voir toute la galerie <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== 05 — AVIS (grande citation + carrousel) ====================== -->
+    <section class="section avis">
+      <div class="container">
+        <div class="sec-head reveal" style="margin-bottom:36px;">
+          <span class="sec-index"><span class="num">05</span> On en parle</span>
+        </div>
+
+        <blockquote class="avis__lead reveal">
+          <span class="q">«</span> Un endroit hors du temps. La coupe est superbe,
+          mais c'est l'atmosphère — les meubles, la musique, les chats — qui
+          fait qu'on revient. <span class="q">»</span>
+        </blockquote>
+        <div class="avis__score reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>Une clientèle fidèle</strong> · avis Google &amp; Instagram</span>
+        </div>
+
+        <!-- Carrousel horizontal (scroll-snap) -->
+        <div class="carousel reveal" tabindex="0" aria-label="Avis de clients, faites défiler horizontalement">
+          <figure class="review">
+            <div class="stars" aria-label="Note : 5 sur 5">★★★★★</div>
+            <blockquote>« Accueil chaleureux, on se sent comme à la maison. Ma coupe au rasoir est exactement ce que je voulais. »</blockquote>
+            <figcaption>
+              <span class="review__avatar" aria-hidden="true">M</span>
+              <span><strong>Marc D.</strong><small>Il y a 1 mois · Google</small></span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="Note : 5 sur 5">★★★★★</div>
+            <blockquote>« Une couleur bio sublime et un vrai conseil visagiste. Et puis ce décor de brocante… on adore. »</blockquote>
+            <figcaption>
+              <span class="review__avatar" aria-hidden="true">S</span>
+              <span><strong>Sonia L.</strong><small>Il y a 2 mois · Google</small></span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="Note : 5 sur 5">★★★★★</div>
+            <blockquote>« Le coiffeur s'est déplacé chez nous pour le mariage. Ponctuel, doux avec les enfants, résultat parfait. »</blockquote>
+            <figcaption>
+              <span class="review__avatar" aria-hidden="true">A</span>
+              <span><strong>Amélie R.</strong><small>Octobre · Google</small></span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="Note : 5 sur 5">★★★★★</div>
+            <blockquote>« Sans rendez-vous un samedi, pris rapidement. Le chat sur les genoux pendant la coupe, le bonheur. »</blockquote>
+            <figcaption>
+              <span class="review__avatar" aria-hidden="true">K</span>
+              <span><strong>Karim B.</strong><small>Il y a 3 semaines · Google</small></span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="carousel-hint reveal">← Faites défiler pour lire d'autres avis →</p>
+      </div>
+    </section>
+
+    <!-- ====================== 06 — ENCART À DOMICILE ====================== -->
+    <section class="section">
+      <div class="container">
+        <div class="domicile reveal">
+          <div>
+            <span class="domicile__zone"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Paris &amp; Île-de-France</span>
+            <h2>Le salon vient à vous</h2>
+            <p>Mariage, événement, ou simple envie de rester chez soi : on se
+              déplace à domicile dans Paris et toute l'Île-de-France, avec le
+              même soin et le même matériel qu'au salon.</p>
+            <a class="btn btn--solid" href="contact.html#rdv">
+              <i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Demander un déplacement
+            </a>
+          </div>
+          <div>
+            <!-- Espace visuel décoratif (le filigrane est géré en CSS) -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CTA CONTACT FINAL ====================== -->
+    <section class="section section--noir">
+      <div class="container">
+        <div class="sec-head reveal" style="margin-bottom:30px;">
+          <span class="sec-index"><span class="num">07</span> Rendez-vous</span>
+          <h2>On vous attend rue Saint-Laurent</h2>
+          <p>Avec ou sans rendez-vous, au salon ou chez vous. Appelez-nous ou
+            envoyez votre demande en ligne — on vous rappelle vite.</p>
+        </div>
+        <div class="hero__cta reveal" data-delay="1">
+          <a class="btn btn--outline-light" href="tel:+33659065587">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i> 06&nbsp;59&nbsp;06&nbsp;55&nbsp;87
+          </a>
+          <a class="btn btn--outline-light" href="contact.html#rdv">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i> Demander un rendez-vous
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="index.html" aria-label="Coiffure Saint Laurent — accueil">
+            <img class="brand__logo" src="images/logo.png" alt="Coiffure Saint Laurent" onerror="this.style.display='none'" />
+            <span class="brand__text">
+              <strong>Coiffure Saint Laurent</strong>
+              <span>Paris 10ᵉ · Visagiste</span>
+            </span>
+          </a>
+          <p>Salon visagiste mixte &amp; cabinet de curiosités au cœur du 10ᵉ.
+            Coupe, couleurs bio, soin et beauté — avec ou sans rendez-vous, et
+            à domicile dans toute l'Île-de-France.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/coiffure_saint_laurent/" target="_blank" rel="noopener" aria-label="Instagram Coiffure Saint Laurent">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/coiffuresaintlaurent" target="_blank" rel="noopener" aria-label="Facebook Coiffure Saint Laurent">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="tel:+33659065587" aria-label="Appeler le salon">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="prestations.html">Prestations</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Horaires</h4>
+          <!-- ★ Horaires à confirmer avec le salon ★ -->
+          <ul class="footer__hours">
+            <li><span>Lundi</span><span class="rdv">Sur RDV</span></li>
+            <li><span>Mar–Sam</span><span>10h–19h30</span></li>
+            <li><span>Dimanche</span><span class="rdv">Sur RDV</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Coordonnées</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>20 rue Saint-Laurent<br />75010 Paris</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+33659065587">06 59 06 55 87</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Coiffure Saint Laurent · Tous droits réservés</span>
+        <span>20 rue Saint-Laurent, 75010 Paris</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
